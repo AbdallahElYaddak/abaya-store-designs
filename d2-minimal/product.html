@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عباية — مروة · عبايات</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div data-slot="header"></div>
+
+<main id="main">
+  <div class="wrap pdp">
+    <div class="stack">
+      <figure class="zoom-box"><img data-p-main src="" alt=""></figure>
+      <div class="pair">
+        <figure class="zoom-box"><img id="v2" src="" alt="" class="zoomed"></figure>
+        <figure class="zoom-box"><img id="v3" src="" alt=""></figure>
+      </div>
+    </div>
+
+    <div class="info">
+      <nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a>/<a href="shop.html">المتجر</a>/<a data-p="cat-link" href="#"></a></nav>
+      <em class="tag" data-p="tag"></em>
+      <h1 data-p="name"></h1>
+      <div class="price-row"><span data-p="price"></span><s data-p="old"></s><span class="save" data-p="save"></span></div>
+      <p class="desc" data-p="desc"></p>
+
+      <div class="opt">
+        <div class="opt-h">اللون <span data-p-color-name></span></div>
+        <div class="colors" data-p-colors></div>
+      </div>
+      <div class="opt">
+        <div class="opt-h">الطول بالإنش <span>المخطّط نفد</span></div>
+        <div class="sizes" data-p-sizes></div>
+      </div>
+
+      <div class="buy">
+        <div class="qty"><button type="button" data-qty="1" aria-label="زيادة"><span data-icon="plus"></span></button><output data-p-qty>1</output><button type="button" data-qty="-1" aria-label="إنقاص"><span data-icon="minus"></span></button></div>
+        <button class="btn" data-p-add>أضيفي للسلة <span data-icon="arrow"></span></button>
+      </div>
+      <p class="split">أو ٤ دفعات بقيمة <b data-p="tabby"></b> مع تابي أو تمارا</p>
+
+      <div class="specs">
+        <div><span>الخامة</span><b data-p="fabric"></b></div>
+        <div><span>المجموعة</span><b data-p="cat"></b></div>
+        <div><span>التوصيل</span>٢–٤ أيام لكل المملكة</div>
+        <div><span>الاستبدال</span>خلال ٧ أيام</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="wrap related">
+    <h2 class="reveal">يكمّل القطعة</h2>
+    <div class="sgrid" data-p-related></div>
+  </section>
+</main>
+
+<div data-slot="footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="site.js"></script>
+<script>
+  Store.initProduct({ card: D.card });
+  const p = Store.get(new URLSearchParams(location.search).get('id')) || Store.products[8];
+  // second view: a close crop of the main photo, or the detail shot when there is one
+  document.getElementById('v2').src = p.gallery[1] || p.photo;
+  if (p.gallery[1]) document.getElementById('v2').classList.remove('zoomed');
+  // third view: a close crop of the hem
+  const v3 = document.getElementById('v3'); v3.src = p.photo; v3.alt = '';
+  v3.style.transform = 'scale(1.8)'; v3.style.transformOrigin = '50% 88%';
+</script>
+</body>
+</html>

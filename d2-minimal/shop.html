@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المتجر — مروة · عبايات</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div data-slot="header"></div>
+
+<main id="main">
+  <div class="wrap shop-head">
+    <h1><span data-shop-title>كل العبايات</span><sup data-shop-count>20</sup></h1>
+    <p class="lbl">الرئيسية / المتجر</p>
+  </div>
+
+  <div class="fbar">
+    <div class="wrap">
+      <div class="chips" data-build="cats"></div>
+      <span class="sep"></span>
+      <div class="chips" data-build="colors"></div>
+      <span class="sep"></span>
+      <div class="chips" data-build="sizes"></div>
+      <div class="end">
+        <button class="chips more-f" data-filters-toggle style="border:1px solid var(--line);border-radius:999px;background:none;padding:6px 14px">اللون والطول</button>
+        <select data-sort aria-label="ترتيب">
+          <option value="featured">ترتيب: المميّزة</option>
+          <option value="new">الأحدث</option>
+          <option value="low">السعر ↑</option>
+          <option value="high">السعر ↓</option>
+        </select>
+        <div class="cols-toggle" role="group" aria-label="عدد الأعمدة">
+          <button type="button" data-cols="2">٢</button><button type="button" data-cols="3" class="on">٣</button><button type="button" data-cols="4">٤</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap sgrid" data-shop-grid></div>
+</main>
+
+<div data-slot="footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="site.js"></script>
+<script>
+  Store.initShop({ card: D.card });
+  document.querySelectorAll('[data-cols]').forEach((b) => b.addEventListener('click', () => {
+    document.querySelector('.sgrid').style.setProperty('--cols', b.dataset.cols);
+    document.querySelectorAll('[data-cols]').forEach((x) => x.classList.toggle('on', x === b));
+  }));
+</script>
+</body>
+</html>

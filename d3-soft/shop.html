@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المتجر — عبايات مروة</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=El+Messiri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div data-slot="header"></div>
+
+<main id="main">
+  <section class="shop-hero">
+    <span class="blob b1" style="top:-260px"></span>
+    <span class="kicker">✿ <span data-shop-count>20</span> قطعة</span>
+    <h1 data-shop-title>كل العبايات</h1>
+    <p>اختاري مجموعتك، وخلّي الباقي علينا</p>
+    <div class="cat-tabs" data-build="cats"></div>
+  </section>
+
+  <div class="wrap">
+    <div class="shop-bar">
+      <button class="open-f" data-filters-toggle><span data-icon="filter"></span> اللون والمقاس والسعر</button>
+      <span class="count">عرض <b data-shop-count>20</b> قطعة</span>
+      <select data-sort aria-label="ترتيب">
+        <option value="featured">الأكثر حباً</option>
+        <option value="new">الأحدث</option>
+        <option value="low">السعر: من الأقل</option>
+        <option value="high">السعر: من الأعلى</option>
+      </select>
+    </div>
+    <div class="grid" data-shop-grid style="padding-bottom:90px"></div>
+  </div>
+
+  <div class="scrim" data-filters-toggle></div>
+  <aside class="drawer" aria-label="الفلاتر">
+    <h3>فلتري براحتك <button class="icon-btn" data-filters-toggle aria-label="إغلاق"><span data-icon="close"></span></button></h3>
+    <h4>اللون</h4><div class="chips" data-build="colors"></div>
+    <h4>الطول (إنش)</h4><div class="chips" data-build="sizes"></div>
+    <h4>السعر: حتى <span data-max-out></span></h4>
+    <input type="range" min="290" max="1000" step="10" value="1000" data-max aria-label="أعلى سعر">
+    <button class="btn" data-filters-toggle>عرض النتائج</button>
+  </aside>
+</main>
+
+<div data-slot="footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="site.js"></script>
+<script>Store.initShop({ card: D.card });</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الهوية البصرية — ورد — عبايات مروة</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=El+Messiri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div data-slot="header"></div>
+
+<main>
+  <section class="bp-hero">
+    <span class="blob b1"></span><span class="blob b2"></span>
+    <div id="hero-logo"></div>
+    <p style="margin-top:30px"><span class="kicker">الهوية البصرية · النموذج ٣ · ورد</span></p>
+  </section>
+
+  <section class="bp-sec wrap">
+    <div class="sec-h reveal"><span class="kicker">الفكرة</span><h2>وردة، وختم، وكلمة حلوة</h2>
+      <p style="max-width:720px">الوردة مرسومة بخط واحد متصل، مثل خيط التطريز. اسم «مروة» بخط المسيري بحروفه المستديرة، فوقه «عبايات» صغيرة. الختم الدائري يُطبع على أكياس الهدايا وبطاقات الشكر.</p></div>
+    <div class="bento">
+      <div class="w2 h2 ctr reveal" style="background:var(--blush)" id="b1"><small>الشعار الأساسي</small></div>
+      <div class="ctr reveal" style="background:var(--mauve);color:#fff" id="b2"><small>الوردة وحدها</small></div>
+      <div class="ctr reveal" style="background:#fff;box-shadow:0 16px 40px -28px rgba(107,65,82,.5)" id="b3"><small>الختم</small></div>
+      <div class="w2 reveal" style="background:linear-gradient(120deg,#f3d6d0,#ead5e3)"><h3 style="font-size:30px">«هديتك وصلت 💌»</h3><small>نبرة الكلام: قريبة، دافية، كأنها صديقة تنصحك</small></div>
+    </div>
+  </section>
+
+  <section class="bp-sec wrap">
+    <div class="sec-h reveal"><span class="kicker">الألوان</span><h2>ألوان الورد والغروب</h2></div>
+    <div class="sw-big">
+      <div class="reveal"><span style="background:#fffaf6;border:1px solid #f1d6cf"></span><b>كريمي</b>#FFFAF6</div>
+      <div class="reveal"><span style="background:#f8e8e3"></span><b>وردي فاتح</b>#F8E8E3</div>
+      <div class="reveal"><span style="background:#cf8f88"></span><b>ورد</b>#CF8F88</div>
+      <div class="reveal"><span style="background:#6b4152"></span><b>موف</b>#6B4152</div>
+      <div class="reveal"><span style="background:#4a2c39"></span><b>برقوقي</b>#4A2C39</div>
+      <div class="reveal"><span style="background:#a9b8a4"></span><b>مريمية</b>#A9B8A4</div>
+    </div>
+  </section>
+
+  <section class="bp-sec wrap">
+    <div class="sec-h reveal"><span class="kicker">الخطوط</span><h2>المسيري والمراعي</h2></div>
+    <div class="types">
+      <div class="reveal"><small>El Messiri · العناوين والشعار</small><div class="a">عباية ناعمة</div><p>حروف مستديرة فيها أنوثة وثقة.</p></div>
+      <div class="reveal"><small>Almarai · النصوص والأسعار</small><div class="b">٤١٠ ر.س</div><p>واضح ومقروء على الجوال، ووزنه العريض يبرز الأسعار والأزرار.</p></div>
+    </div>
+  </section>
+
+  <section class="bp-sec wrap">
+    <div class="sec-h reveal"><span class="kicker">عناصر الواجهة</span><h2>أزرار وبطاقات</h2></div>
+    <p class="reveal" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="shop.html">تسوّقي الآن</a><a class="btn soft" href="shop.html">الألوان الناعمة</a><span class="kicker">✿ جديد</span></p>
+    <div class="grid" id="demo" style="margin-top:30px"></div>
+  </section>
+</main>
+
+<div data-slot="footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="site.js"></script>
+<script>
+  document.getElementById('hero-logo').innerHTML = D.logo();
+  document.getElementById('b1').insertAdjacentHTML('afterbegin', D.logo().replace('class="logo"', 'class="logo" style="transform:scale(2.2)"'));
+  document.getElementById('b2').insertAdjacentHTML('afterbegin', D.rose('#f8c9c2', 'big').replace('class="rose big"', 'class="rose" style="width:90px;height:96px"'));
+  document.getElementById('b3').insertAdjacentHTML('afterbegin', D.stamp('#b8716c'));
+  Store.grid(document.getElementById('demo'), Store.pick(['warda', 'lavender', 'fuchsia', 'karaz']), D.card);
+</script>
+</body>
+</html>

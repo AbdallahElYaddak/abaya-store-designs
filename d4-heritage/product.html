@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عباية — مروة · عبايات</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div data-slot="header"></div>
+
+<main id="main" class="wrap">
+  <div class="pdp">
+    <div class="gal">
+      <div class="main zoom-box"><img data-p-main src="" alt=""></div>
+      <div class="thumbs" data-p-thumbs></div>
+    </div>
+    <div class="info">
+      <nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a>◆<a href="shop.html">المتجر</a>◆<a data-p="cat-link" href="#"></a></nav>
+      <em class="tag" data-p="tag"></em>
+      <h1 data-p="name"></h1>
+      <div class="price-row"><span data-p="price"></span><s data-p="old"></s><span class="save" data-p="save"></span></div>
+      <p class="desc" data-p="desc"></p>
+      <p class="bnpl">أو ٤ دفعات بقيمة <b data-p="tabby"></b> مع <b>تابي</b> أو <b>تمارا</b> · بدون فوائد</p>
+
+      <div class="opt"><div class="opt-h">اللون <span data-p-color-name></span></div><div class="colors" data-p-colors></div></div>
+      <div class="opt"><div class="opt-h">الطول بالإنش <a href="#" onclick="document.getElementById('guide').showModal();return false">دليل المقاسات</a></div><div class="sizes" data-p-sizes></div></div>
+
+      <div class="buy">
+        <div class="qty"><button type="button" data-qty="1" aria-label="زيادة"><span data-icon="plus" data-w="2"></span></button><output data-p-qty>1</output><button type="button" data-qty="-1" aria-label="إنقاص"><span data-icon="minus" data-w="2"></span></button></div>
+        <button class="btn" data-p-add>أضيفي للسلة <span data-icon="bag" data-w="2"></span></button>
+      </div>
+
+      <div class="facts">
+        <div><span>الخامة</span><b data-p="fabric"></b></div>
+        <div><span>المجموعة</span><b data-p="cat"></b></div>
+        <div><span>التوصيل</span>٢–٤ أيام · مجاني فوق ٣٠٠</div>
+        <div><span>الاستبدال</span>خلال ٧ أيام</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="piece-story reveal">
+    <span id="pstar"></span>
+    <div><h2>حكاية القطعة</h2><p style="margin:0;opacity:.85">كل عباية من مروة تأتي ببطاقة تحكي أصل نقشتها، وبرقم تسلسلي إذا كانت من إصدار محدود. نغلّفها بقماش قطني مطبوع بنقش السدو، تقدرين تستخدمينه بعدين كحقيبة.</p></div>
+  </section>
+
+  <section class="sec" style="padding-top:80px">
+    <div class="sec-head reveal"><div><p class="pre">من نفس الروح</p><h2>قطع قد تعجبك</h2></div></div>
+    <div class="grid" data-p-related></div>
+  </section>
+</main>
+
+<dialog id="guide">
+  <button class="x" onclick="this.closest('dialog').close()" aria-label="إغلاق"><span data-icon="close" data-w="2"></span></button>
+  <h3>دليل المقاسات</h3>
+  <p style="font-size:14px;margin:6px 0 0">المقاس = طول العباية من الكتف للأرض بالإنش.</p>
+  <table>
+    <tr><th>المقاس</th><th>طولك (سم)</th><th>الصدر (سم)</th></tr>
+    <tr><td>52</td><td>150–155</td><td>120</td></tr><tr><td>54</td><td>155–160</td><td>124</td></tr><tr><td>56</td><td>160–165</td><td>128</td></tr>
+    <tr><td>58</td><td>165–170</td><td>132</td></tr><tr><td>60</td><td>170–175</td><td>136</td></tr><tr><td>62</td><td>175–180</td><td>140</td></tr>
+  </table>
+</dialog>
+
+<div data-slot="footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="site.js"></script>
+<script>
+  Store.initProduct({ card: D.card });
+  document.getElementById('pstar').outerHTML = D.star();
+</script>
+</body>
+</html>

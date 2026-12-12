@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المتجر — مروة · عبايات</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div data-slot="header"></div>
+
+<main id="main">
+  <section class="shop-head">
+    <div class="wrap">
+      <div><p class="pre" style="color:var(--copper-2)">المتجر</p><h1 data-shop-title>كل العبايات</h1></div>
+      <span class="big" data-shop-count>20</span>
+    </div>
+  </section>
+
+  <div class="wrap shop">
+    <aside class="filters" aria-label="الفلاتر">
+      <div><h4>المجموعة</h4><div class="chips" data-build="cats"></div></div>
+      <div><h4>اللون</h4><div class="chips" data-build="colors"></div></div>
+      <div><h4>الطول (إنش)</h4><div class="chips" data-build="sizes"></div></div>
+      <div><h4>السعر حتى <span data-max-out></span></h4><input type="range" min="290" max="1000" step="10" value="1000" data-max aria-label="أعلى سعر"></div>
+    </aside>
+    <section>
+      <div class="toolbar">
+        <button class="filters-btn" data-filters-toggle><span data-icon="filter" data-w="2"></span> الفلاتر</button>
+        <span class="count"><span data-shop-count>20</span> قطعة</span>
+        <select data-sort aria-label="ترتيب">
+          <option value="featured">الترتيب: المميّزة</option>
+          <option value="new">الأحدث</option>
+          <option value="low">السعر: من الأقل</option>
+          <option value="high">السعر: من الأعلى</option>
+        </select>
+      </div>
+      <div class="grid" data-shop-grid></div>
+    </section>
+  </div>
+</main>
+
+<div data-slot="footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="site.js"></script>
+<script>Store.initShop({ card: D.card });</script>
+</body>
+</html>

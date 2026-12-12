@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الهوية البصرية — رمل — مروة · عبايات</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div data-slot="header"></div>
+
+<main>
+  <section class="bp-hero">
+    <div id="hero-logo"></div>
+    <p class="lbl">الهوية البصرية · النموذج ٢ · رمل</p>
+  </section>
+
+  <section class="wrap bp">
+    <div><p class="lbl">٠١ · الفكرة</p><h2>شكل واحد يحكي كل شيء</h2></div>
+    <div>
+      <p class="lead" style="margin-top:0">العلامة امرأة بعباية مفتوحة، مرسومة بأقل عدد ممكن من الخطوط: دائرة للرأس، وقوس للجسم، وشقّ في المنتصف للعباية المفتوحة. تنقرأ من بعيد على كيس التسوّق، وتشتغل صغيرة كأيقونة للتطبيق.</p>
+      <p class="lead">الاسم «مروة» يُكتب كبير وثقيل، وكلمة «عبايات» جنبه بوزن خفيف. الفاصل الرفيع بينهم مستوحى من خط الخياطة.</p>
+    </div>
+  </section>
+
+  <section class="wrap bp">
+    <div><p class="lbl">٠٢ · العلامة</p><h2>البناء والصيغ</h2></div>
+    <div class="construct">
+      <div class="grid-bg reveal" id="c1"><small>شبكة البناء</small></div>
+      <div class="reveal" style="background:var(--ink);color:var(--bone)" id="c2"><small>معكوسة</small></div>
+      <div class="reveal" style="background:var(--clay);color:var(--bone)" id="c3"><small>أيقونة التطبيق</small></div>
+    </div>
+  </section>
+
+  <section class="wrap bp">
+    <div><p class="lbl">٠٣ · الألوان</p><h2>ألوان الرمل والحجر</h2><p class="lead">العظمي هو الخلفية دائماً. الطيني للمسات الصغيرة بس: سعر مخفّض، أو زر عند المرور.</p></div>
+    <div class="palette">
+      <div class="reveal" style="background:#f7f4ef;border:1px solid var(--line)"><b>عظمي</b>#F7F4EF</div>
+      <div class="reveal" style="background:#e9e1d5"><b>رمل</b>#E9E1D5</div>
+      <div class="reveal" style="background:#a9764e;color:#fff"><b>طين</b>#A9764E</div>
+      <div class="reveal" style="background:#8a8478;color:#fff"><b>حجر</b>#8A8478</div>
+      <div class="reveal" style="background:#23211e;color:#f7f4ef"><b>فحم</b>#23211E</div>
+    </div>
+  </section>
+
+  <section class="wrap bp">
+    <div><p class="lbl">٠٤ · الخط</p><h2>Readex Pro</h2><p class="lead">خط واحد بأوزان متعددة، عربي ولاتيني بنفس الروح الهندسية. الأوزان تصنع الترتيب بدل تعدد الخطوط.</p></div>
+    <div class="type">
+      <div class="big reveal">أناقة.</div>
+      <div class="weights reveal"><span>خفيف</span><span>عادي</span><span>متوسط</span><span>عريض</span></div>
+      <p class="reveal" style="font-size:18px;max-width:620px;margin:0">عبايات بقصّات نظيفة وخامات تتنفّس، بألوان الرمل والحجر. قطع تلبسينها كل يوم، وتحسين إنها صُنعت لك. 0123456789</p>
+    </div>
+  </section>
+
+  <section class="wrap bp" style="border:0">
+    <div><p class="lbl">٠٥ · التطبيق</p><h2>على أرض الواقع</h2></div>
+    <div class="apps">
+      <div class="reveal" style="background:var(--sand)"><span class="lbl">بطاقة المنتج</span><div class="tagbox" id="tag"><span>عباية رمال · ٥٦</span></div></div>
+      <div class="reveal" style="background:var(--ink);color:var(--bone)"><span class="lbl" style="color:var(--sand)">الأزرار</span>
+        <div style="display:grid;gap:10px;justify-items:start"><a class="btn" style="background:var(--bone);color:var(--ink)" href="shop.html">تسوّقي المجموعة</a><a class="btn" style="background:var(--clay)" href="shop.html">أضيفي للسلة</a></div></div>
+    </div>
+  </section>
+</main>
+
+<div data-slot="footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="site.js"></script>
+<script>
+  document.getElementById('hero-logo').innerHTML = D.logo();
+  document.getElementById('c1').insertAdjacentHTML('afterbegin', D.mark('#23211e'));
+  document.getElementById('c2').insertAdjacentHTML('afterbegin', D.mark('#f7f4ef').replace('var(--bone, #f7f4ef)', '#23211e'));
+  document.getElementById('c3').insertAdjacentHTML('afterbegin', D.mark('#f7f4ef').replace('var(--bone, #f7f4ef)', '#a9764e'));
+  document.getElementById('tag').insertAdjacentHTML('afterbegin', D.mark('#23211e'));
+</script>
+</body>
+</html>

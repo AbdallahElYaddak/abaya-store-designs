@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الهوية البصرية — سدو — مروة · عبايات</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div data-slot="header"></div>
+
+<main>
+  <section class="bp-hero">
+    <div id="wm"></div>
+    <div class="r" id="bigstar"></div>
+  </section>
+
+  <section class="bp-row">
+    <div><p class="pre">٠١ · الفكرة</p><h2>الخاتم والسدو</h2></div>
+    <div><p style="font-size:18px;margin-top:0">العلامة نجمة ثمانية من مربعين متقاطعين، وهو «الخاتم» اللي يتكرر في الزخرفة الإسلامية وأبواب البيوت النجدية. داخلها حرف الميم مبني بالخط الكوفي المربع، كأنه مرسوم على شبكة نسيج.</p>
+      <p>شريط السدو بالأحمر والأسود والعاجي يفصل بين أجزاء الموقع، مثل الحزام اللي يزيّن بيت الشعر. الحواف السوداء العريضة والظلال المسطّحة تعطي الموقع حضور قوي وواضح.</p></div>
+  </section>
+
+  <section class="bp-row">
+    <div><p class="pre">٠٢ · الشعار</p><h2>الصيغ</h2><p>الشعار يشتغل على الأخضر والنحاسي والعاجي، والنجمة لحالها أيقونة للتطبيق.</p></div>
+    <div class="lk">
+      <div style="background:var(--green);color:var(--cream)" id="l1"><small>على الأخضر</small></div>
+      <div style="background:var(--copper)" id="l2"><small>على النحاسي</small></div>
+      <div style="background:var(--cream)" id="l3"><small>على العاجي</small></div>
+    </div>
+  </section>
+
+  <section class="bp-row">
+    <div><p class="pre">٠٣ · الألوان</p><h2>ألوان الصحراء والنسيج</h2></div>
+    <div class="pal">
+      <div style="background:#173a35;color:#f3e9d6"><b>أخضر نخيل</b>#173A35</div>
+      <div style="background:#c0743a"><b>نحاسي</b>#C0743A</div>
+      <div style="background:#8e2f22;color:#f3e9d6"><b>أحمر سدو</b>#8E2F22</div>
+      <div style="background:#f3e9d6"><b>عاجي</b>#F3E9D6</div>
+      <div style="background:#15120f;color:#f3e9d6"><b>فحمي</b>#15120F</div>
+      <div style="background:#e2a06b"><b>نحاسي فاتح</b>#E2A06B</div>
+    </div>
+  </section>
+
+  <section class="bp-row">
+    <div><p class="pre">٠٤ · الخطوط</p><h2>ريم كوفي وتجوّل</h2><p>ريم كوفي للعناوين بروح الكوفي الهندسي، وتجوّل للنصوص لأنه واضح على الجوال.</p></div>
+    <div class="ty"><div class="a reveal">من السدو</div><p class="b reveal">نقوش بيوت الشعر النجدية، مطرّزة بخيوط ذهبية على عبايات معاصرة. هوية نفخر فيها، تلبسينها بثقة. ٠١٢٣٤٥٦٧٨٩</p></div>
+  </section>
+
+  <section class="bp-row">
+    <div><p class="pre">٠٥ · النقش</p><h2>شريط السدو</h2><p>نقش متكرر يُستخدم كفاصل، وكخلفية خفيفة للصور، وعلى أكياس التغليف وشريط الهدايا.</p></div>
+    <div><div class="pattern-demo"></div><p style="display:flex;gap:16px;flex-wrap:wrap;margin-top:30px"><a class="btn" href="shop.html">تسوّقي الآن</a><a class="btn dark" href="shop.html">كل المجموعة</a><a class="btn light" href="shop.html">المطرّزة</a></p></div>
+  </section>
+</main>
+
+<div data-slot="footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="site.js"></script>
+<script>
+  document.getElementById('wm').innerHTML = D.wordmark();
+  document.getElementById('bigstar').innerHTML = D.star();
+  document.getElementById('l1').insertAdjacentHTML('afterbegin', D.logo());
+  document.getElementById('l2').insertAdjacentHTML('afterbegin', D.star('#15120f', '#c0743a'));
+  document.getElementById('l3').insertAdjacentHTML('afterbegin', `<span style="color:#173a35">${D.logo('#173a35', '#f3e9d6')}</span>`);
+</script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المتجر — عبايات مروة</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div data-slot="header"></div>
+
+<main id="main">
+  <section class="phead">
+    <nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a><span>/</span><span>المتجر</span></nav>
+    <h1 data-shop-title>كل العبايات</h1>
+    <p class="eyebrow c" style="margin-top:14px"><span data-shop-count>20</span>&nbsp;قطعة</p>
+  </section>
+
+  <div class="wrap shop">
+    <aside class="filters" aria-label="الفلاتر">
+      <div class="fgroup list"><h4>المجموعة</h4><div data-build="cats"></div></div>
+      <div class="fgroup"><h4>اللون</h4><div data-build="colors" class="chips"></div></div>
+      <div class="fgroup"><h4>الطول (إنش)</h4><div data-build="sizes" class="chips"></div></div>
+      <div class="fgroup"><h4>السعر</h4>
+        <input type="range" min="290" max="1000" step="10" value="1000" data-max aria-label="أعلى سعر">
+        <div class="range-out"><span>حتى <b data-max-out></b></span></div>
+      </div>
+    </aside>
+
+    <section>
+      <div class="toolbar">
+        <button class="filters-btn" data-filters-toggle><span data-icon="filter"></span> الفلاتر</button>
+        <span>عرض <b data-shop-count>20</b> قطعة</span>
+        <label>ترتيب حسب
+          <select data-sort>
+            <option value="featured">المميّزة</option>
+            <option value="new">الأحدث</option>
+            <option value="low">السعر: من الأقل</option>
+            <option value="high">السعر: من الأعلى</option>
+          </select>
+        </label>
+      </div>
+      <div class="grid" data-shop-grid></div>
+    </section>
+  </div>
+</main>
+
+<div data-slot="footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="site.js"></script>
+<script>Store.initShop({ card: D.card });</script>
+</body>
+</html>

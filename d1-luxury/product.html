@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عباية — عبايات مروة</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div data-slot="header"></div>
+
+<main id="main" class="wrap">
+  <div class="pdp">
+    <div class="gal">
+      <div class="thumbs" data-p-thumbs></div>
+      <div class="main-img zoom-box"><img data-p-main src="" alt=""></div>
+    </div>
+
+    <div class="info">
+      <nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a><span>/</span><a href="shop.html">المتجر</a><span>/</span><a data-p="cat-link" href="#"></a></nav>
+      <em class="tag" data-p="tag"></em>
+      <h1 data-p="name"></h1>
+      <div class="price-row"><span class="now" data-p="price"></span><s data-p="old"></s><span class="save" data-p="save"></span></div>
+      <p style="color:#5f574b" data-p="desc"></p>
+      <p class="split">أو قسّميها على ٤ دفعات بقيمة <b data-p="tabby"></b> بدون فوائد مع <b>تابي</b> أو <b>تمارا</b></p>
+
+      <div class="opt">
+        <div class="opt-h">اللون: <span data-p-color-name></span></div>
+        <div class="colors" data-p-colors></div>
+      </div>
+      <div class="opt">
+        <div class="opt-h"><span style="color:inherit">الطول (إنش)</span><a href="#" onclick="document.getElementById('guide').showModal();return false">دليل المقاسات</a></div>
+        <div class="sizes" data-p-sizes></div>
+      </div>
+
+      <div class="buy">
+        <div class="qty"><button type="button" data-qty="1" aria-label="زيادة"><span data-icon="plus"></span></button><output data-p-qty>1</output><button type="button" data-qty="-1" aria-label="إنقاص"><span data-icon="minus"></span></button></div>
+        <button class="btn solid" data-p-add>أضيفي إلى السلة</button>
+        <button class="wish" aria-label="أضيفي للمفضلة" onclick="Store.toast('أُضيفت للمفضلة')"><span data-icon="heart"></span></button>
+      </div>
+
+      <details open><summary>التفاصيل</summary><ul><li>الخامة: <span data-p="fabric"></span></li><li>المجموعة: <span data-p="cat"></span></li><li>تأتي مع طرحة من نفس القماش</li><li>القصّة واسعة، اختاري مقاسك المعتاد</li></ul></details>
+      <details><summary>العناية بالقطعة</summary><p>غسيل جاف للقطع المطرّزة، وغسيل يدوي بماء بارد للعبايات السادة. كيّ على حرارة منخفضة من الداخل.</p></details>
+      <details><summary>الشحن والاستبدال</summary><p>توصيل خلال ٢–٤ أيام عمل لكل مدن المملكة، مجاني للطلبات فوق ٣٠٠ ر.س. استبدال خلال ٧ أيام بشرط أن تكون القطعة بحالتها الأصلية.</p></details>
+
+      <div class="perks">
+        <div><span data-icon="truck" data-w="1.2"></span>شحن مجاني فوق ٣٠٠ ر.س</div>
+        <div><span data-icon="needle" data-w="1.2"></span>تعديل الطول مجاناً</div>
+        <div><span data-icon="swap" data-w="1.2"></span>استبدال خلال ٧ أيام</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec" style="padding-top:40px">
+    <div class="sec-head reveal" style="justify-content:center;text-align:center"><div><p class="eyebrow c">قد يعجبك أيضاً</p><h2 class="sec-title">أكملي الإطلالة</h2></div></div>
+    <div class="grid" data-p-related></div>
+  </section>
+</main>
+
+<dialog id="guide">
+  <button class="x" onclick="this.closest('dialog').close()" aria-label="إغلاق"><span data-icon="close"></span></button>
+  <h3>دليل المقاسات</h3>
+  <p style="font-size:14px;color:#5f574b">المقاس هو طول العباية من الكتف إلى الأرض بالإنش. اختاري الطول حسب طولك مع الكعب المعتاد.</p>
+  <table>
+    <tr><th>المقاس</th><th>طولك (سم)</th><th>عرض الصدر (سم)</th></tr>
+    <tr><td>52</td><td>150–155</td><td>120</td></tr>
+    <tr><td>54</td><td>155–160</td><td>124</td></tr>
+    <tr><td>56</td><td>160–165</td><td>128</td></tr>
+    <tr><td>58</td><td>165–170</td><td>132</td></tr>
+    <tr><td>60</td><td>170–175</td><td>136</td></tr>
+    <tr><td>62</td><td>175–180</td><td>140</td></tr>
+  </table>
+</dialog>
+
+<div data-slot="footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="site.js"></script>
+<script>Store.initProduct({ card: D.card });</script>
+</body>
+</html>

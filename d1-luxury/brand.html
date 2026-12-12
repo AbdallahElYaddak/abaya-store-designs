@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الهوية البصرية — ليل وذهب — عبايات مروة</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div data-slot="header"></div>
+
+<main>
+  <section class="bp-hero">
+    <div id="hero-logo" class="load-in"></div>
+    <p class="eyebrow c" style="margin-top:40px">الهوية البصرية · النموذج ١ · ليل وذهب</p>
+  </section>
+
+  <section class="bp-sec wrap">
+    <p class="eyebrow reveal">الفكرة</p>
+    <h2 class="reveal">قوس، وحرف، وخيط ذهب</h2>
+    <div class="voice">
+      <div class="reveal"><h3>القوس</h3><p>إطار الشعار قوس مستوحى من مداخل البيوت النجدية والمساجد القديمة، وهو نفس شكل الصور في الموقع: كل عباية تُعرض كأنها خلف باب فخم.</p></div>
+      <div class="reveal"><h3>حرف الميم</h3><p>«م» مروة بخط الرقعة، وسط القوس مثل ختم دار أزياء. يشتغل لوحده كأيقونة للتطبيق والمتصفح وختم الشمع على العلب.</p></div>
+      <div class="reveal"><h3>الماسة</h3><p>الماسة الصغيرة فوق القوس هي «الغرزة الأولى»، وتتكرر في الموقع كفاصل بين العناصر (✦).</p></div>
+    </div>
+  </section>
+
+  <section class="bp-sec wrap">
+    <p class="eyebrow reveal">الشعار</p>
+    <h2 class="reveal">الصيغ والاستخدامات</h2>
+    <div class="lockups">
+      <div class="lk-dark reveal" id="lk1"><small style="color:#c9a35b">على الأسود</small></div>
+      <div class="lk-gold reveal" id="lk2"><small>على الذهبي</small></div>
+      <div class="lk-light reveal" id="lk3"><small>على العاجي</small></div>
+    </div>
+  </section>
+
+  <section class="bp-sec wrap">
+    <p class="eyebrow reveal">الألوان</p>
+    <h2 class="reveal">لوحة الليل والذهب</h2>
+    <div class="palette">
+      <div class="reveal" style="background:#0c0b09;color:#e8d3a2"><b>حبر الليل</b>#0C0B09</div>
+      <div class="reveal" style="background:#201b15;color:#e8d3a2"><b>فحمي</b>#201B15</div>
+      <div class="reveal" style="background:#c9a35b;color:#0c0b09"><b>ذهب</b>#C9A35B</div>
+      <div class="reveal" style="background:#e8d3a2;color:#0c0b09"><b>ذهب فاتح</b>#E8D3A2</div>
+      <div class="reveal" style="background:#f6f0e6"><b>عاجي</b>#F6F0E6</div>
+      <div class="reveal" style="background:#8f8474;color:#fff"><b>رمادي دافئ</b>#8F8474</div>
+    </div>
+  </section>
+
+  <section class="bp-sec wrap">
+    <p class="eyebrow reveal">الخطوط</p>
+    <h2 class="reveal">أربعة أصوات، شخصية واحدة</h2>
+    <div class="type-row reveal"><div><b>عارف رقعة</b><small>الشعار والعناوين الكبيرة</small></div><div class="s1">عبايات مروة</div></div>
+    <div class="type-row reveal"><div><b>أميري</b><small>العناوين وأسماء المنتجات</small></div><div class="s2">أناقة تُروى بخيوط الذهب</div></div>
+    <div class="type-row reveal"><div><b>IBM Plex Sans Arabic</b><small>النصوص والأزرار</small></div><div class="s3">عبايات تُفصَّل بعناية في الرياض، بخامات يابانية وتطريز يدوي يأخذ ساعات، لتليق بكل مناسبة في حياتك.</div></div>
+    <div class="type-row reveal"><div><b>Cormorant Garamond</b><small>اللمسات اللاتينية</small></div><div class="s4">MARWA</div></div>
+  </section>
+
+  <section class="bp-sec wrap" style="border:0">
+    <p class="eyebrow reveal">عناصر الواجهة</p>
+    <h2 class="reveal">الأزرار والبطاقات</h2>
+    <div class="ui-demo reveal"><a class="btn solid" href="shop.html">تسوّقي الآن</a><a class="btn" href="shop.html">اكتشفي المزيد</a><span class="tag" style="position:static">جديد</span></div>
+    <div class="grid" id="demo-cards" style="margin-top:40px"></div>
+  </section>
+</main>
+
+<div data-slot="footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="site.js"></script>
+<script>
+  document.getElementById('hero-logo').innerHTML = D.emblem() + D.wordmark();
+  document.getElementById('lk1').insertAdjacentHTML('afterbegin', D.logo());
+  document.getElementById('lk2').insertAdjacentHTML('afterbegin', D.emblem('#0c0b09'));
+  document.getElementById('lk3').insertAdjacentHTML('afterbegin', `<span class="logo" style="flex-direction:column;display:flex;align-items:center;gap:14px">${D.emblem('#8a6a32')}${D.wordmark()}</span>`);
+  Store.grid(document.getElementById('demo-cards'), Store.pick(['hijaz', 'karaz', 'caramel', 'asas']), D.card);
+</script>
+</body>
+</html>
